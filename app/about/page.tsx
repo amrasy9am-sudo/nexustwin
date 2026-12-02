@@ -1,7 +1,5 @@
 import Link from "next/link";
 
-const REPO = "https://github.com/amrasy9am-sudo/nexustwin";
-
 export default function About() {
   return (
     <>
@@ -15,7 +13,6 @@ export default function About() {
           <div style={{ display: "flex", gap: 8, marginTop: 18, flexWrap: "wrap" }}>
             <Link className="btn pri" href="/twin/rig-01">Open the 3D twin</Link>
             <a className="btn" href="/docs/NexusTwin_Proposal.pdf" target="_blank">Full proposal (PDF, 129 pages)</a>
-            <a className="btn" href={REPO} target="_blank" rel="noreferrer">Source code on GitHub</a>
           </div>
         </div>
       </div>
@@ -84,7 +81,7 @@ export default function About() {
           <img src="/diagrams/w01_wiring.svg" alt="Wiring diagram" style={{ width: "100%", display: "block" }} />
         </div>
       </div>
-      <div className="dim" style={{ textAlign: "center", fontSize: 12, padding: 10 }}>Designed and built by <b style={{ color: "#E6EDF7" }}>Mohamad Amirul Asyraf</b> · Seri Manjung, Perak · <a href={REPO} style={{ color: "#22D3EE" }}>github.com/amrasy9am-sudo/nexustwin</a></div>
+      <div className="dim" style={{ textAlign: "center", fontSize: 12, padding: 10 }}>Designed and built by <b style={{ color: "#E6EDF7" }}>Mohamad Amirul Asyraf</b> · Seri Manjung, Perak</div>
     </>
   );
 }

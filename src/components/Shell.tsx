@@ -6,7 +6,6 @@ import { getEngine, useEngine, useTick } from "@/lib/store";
 import { Icon } from "./icons";
 import { DemoPanel } from "./DemoPanel";
 
-export const REPO_URL = "https://github.com/amrasy9am-sudo/nexustwin";
 
 const NAV: [string, [string, string, string, boolean?][]][] = [
   ["Operate", [["home", "Command Center", "/"], ["list", "Assets", "/assets"], ["cube", "Digital Twin", "/twin/rig-01"], ["wave", "Signal Analysis", "/signal/rig-01"], ["bell", "Alerts & Incidents", "/alerts"]]],
@@ -67,7 +66,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <span className="pill sim" title="No hardware is connected to this public demo. Data comes from a physics-based simulator running in your browser."><span className="dot" />SIMULATED · physics-based simulator</span>
           <div style={{ marginLeft: "auto", display: "flex", gap: 8 }}>
             <button className="btn vio" onClick={() => setDemo(true)}><Icon name="bolt" size={14} /> Demo controls · inject a fault</button>
-            <a className="btn" href={REPO_URL} target="_blank" rel="noreferrer"><Icon name="github" size={14} /> GitHub</a>
+            <Link className="btn" href="/about">About</Link>
           </div>
         </div>
         <div className="mobile-note" style={{ padding: "10px 22px", background: "rgba(139,92,246,.1)", borderBottom: "1px solid #1C2940", fontSize: 12 }}>Best viewed on a desktop screen. <Link href="/about" style={{ color: "#A5F3FC" }}>About this project →</Link></div>
